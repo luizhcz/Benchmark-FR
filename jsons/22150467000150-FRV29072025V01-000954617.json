@@ -1,0 +1,172 @@
+{
+    "pages": [
+        {
+            "page": 1,
+            "text": "    bradesco\n    bem\n    dtvm\n\n\nVINCI CRÉDITO ESTRUTURADO SELECTION ADVISORY FUNDO DE\n   INVESTIMENTO EM COTAS DE DIREITOS CREDITÓRIOS -\n              RESPONSABILIDADE LIMITADA,\n       CNPJ/MF Nº 22.150.467/0001-50 (“FUNDO”)\n\n\n    Osasco, 29 de julho de 2025\n\n\n                        FATO RELEVANTE\n\n    A BEM DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA., inscrita no\n    CNPJ/MF nº 00.066.670/0001-00, na qualidade de administradora do FUNDO, em\n    atendimento à solicitação da VINCI GESTORA DE RECURSOS LTDA. (“Gestora”),\n    vem, pelo presente, conforme Fato Relevante publicado em 18 de julho de 2025,\n    ANUNCIAR a reabertura do Fundo para novas aplicações, dos cotistas atuais e de\n    novos investidores, a partir da abertura do dia 29 de julho de 2025, inclusive, por\n    tempo indeterminado.\n\n\n    As regras de resgate e saldo mínimo de permanência permanecerão aplicáveis e\n    sem qualquer alteração, conforme estabelecido no regulamento do Fundo.\n\n\n    Atenciosamente,\n\n\n    BEM DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+            "md": "\n# VINCI CRÉDITO ESTRUTURADO SELECTION ADVISORY FUNDO DE INVESTIMENTO EM COTAS DE DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA,\n\n## CNPJ/MF Nº 22.150.467/0001-50 (“FUNDO”)\n\nOsasco, 29 de julho de 2025\n\n## FATO RELEVANTE\n\nA BEM DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA., inscrita no CNPJ/MF nº 00.066.670/0001-00, na qualidade de administradora do FUNDO, em atendimento à solicitação da VINCI GESTORA DE RECURSOS LTDA. (“Gestora”), vem, pelo presente, conforme Fato Relevante publicado em 18 de julho de 2025, ANUNCIAR a reabertura do Fundo para novas aplicações, dos cotistas atuais e de novos investidores, a partir da abertura do dia 29 de julho de 2025, inclusive, por tempo indeterminado.\n\nAs regras de resgate e saldo mínimo de permanência permanecerão aplicáveis e sem qualquer alteração, conforme estabelecido no regulamento do Fundo.\n\nAtenciosamente,\n\nBEM DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.\n",
+            "images": [
+                {
+                    "name": "img_p0_1.png",
+                    "height": 55.04999542236328,
+                    "width": 124.27999877929688,
+                    "x": 85.05000305175781,
+                    "y": 71.30000305175781,
+                    "original_width": 286,
+                    "original_height": 127,
+                    "ocr": [
+                        {
+                            "x": 147,
+                            "y": 82,
+                            "w": 79,
+                            "h": 27,
+                            "confidence": 1,
+                            "text": "dtvm"
+                        },
+                        {
+                            "x": 85,
+                            "y": 82,
+                            "w": 74,
+                            "h": 28,
+                            "confidence": 1,
+                            "text": "bem"
+                        },
+                        {
+                            "x": 83,
+                            "y": 40,
+                            "w": 184,
+                            "h": 40,
+                            "confidence": 1,
+                            "text": "bradesco"
+                        }
+                    ]
+                },
+                {
+                    "name": "page_1.jpg",
+                    "height": 792,
+                    "width": 612,
+                    "x": 0,
+                    "y": 0,
+                    "original_width": 2473,
+                    "original_height": 3200,
+                    "type": "full_page_screenshot"
+                }
+            ],
+            "charts": [],
+            "items": [
+                {
+                    "type": "heading",
+                    "lvl": 1,
+                    "value": "VINCI CRÉDITO ESTRUTURADO SELECTION ADVISORY FUNDO DE INVESTIMENTO EM COTAS DE DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA,",
+                    "md": "# VINCI CRÉDITO ESTRUTURADO SELECTION ADVISORY FUNDO DE INVESTIMENTO EM COTAS DE DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA,",
+                    "bBox": {
+                        "x": 121.82,
+                        "y": 155.3,
+                        "w": 380.04,
+                        "h": 55.68
+                    }
+                },
+                {
+                    "type": "heading",
+                    "lvl": 2,
+                    "value": "CNPJ/MF Nº 22.150.467/0001-50 (“FUNDO”)",
+                    "md": "## CNPJ/MF Nº 22.150.467/0001-50 (“FUNDO”)",
+                    "bBox": {
+                        "x": 184.34,
+                        "y": 220.94,
+                        "w": 255.3,
+                        "h": 12
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "Osasco, 29 de julho de 2025",
+                    "md": "Osasco, 29 de julho de 2025",
+                    "bBox": {
+                        "x": 233.81,
+                        "y": 264.65,
+                        "w": 156.63,
+                        "h": 12
+                    }
+                },
+                {
+                    "type": "heading",
+                    "lvl": 2,
+                    "value": "FATO RELEVANTE",
+                    "md": "## FATO RELEVANTE",
+                    "bBox": {
+                        "x": 259.61,
+                        "y": 308.45,
+                        "w": 104.93,
+                        "h": 12
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "A BEM DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA., inscrita no CNPJ/MF nº 00.066.670/0001-00, na qualidade de administradora do FUNDO, em atendimento à solicitação da VINCI GESTORA DE RECURSOS LTDA. (“Gestora”), vem, pelo presente, conforme Fato Relevante publicado em 18 de julho de 2025, ANUNCIAR a reabertura do Fundo para novas aplicações, dos cotistas atuais e de novos investidores, a partir da abertura do dia 29 de julho de 2025, inclusive, por tempo indeterminado.",
+                    "md": "A BEM DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA., inscrita no CNPJ/MF nº 00.066.670/0001-00, na qualidade de administradora do FUNDO, em atendimento à solicitação da VINCI GESTORA DE RECURSOS LTDA. (“Gestora”), vem, pelo presente, conforme Fato Relevante publicado em 18 de julho de 2025, ANUNCIAR a reabertura do Fundo para novas aplicações, dos cotistas atuais e de novos investidores, a partir da abertura do dia 29 de julho de 2025, inclusive, por tempo indeterminado.",
+                    "bBox": {
+                        "x": 80.06,
+                        "y": 106.84,
+                        "w": 464.22,
+                        "h": 536.58
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "As regras de resgate e saldo mínimo de permanência permanecerão aplicáveis e sem qualquer alteração, conforme estabelecido no regulamento do Fundo.",
+                    "md": "As regras de resgate e saldo mínimo de permanência permanecerão aplicáveis e sem qualquer alteração, conforme estabelecido no regulamento do Fundo.",
+                    "bBox": {
+                        "x": 80.06,
+                        "y": 522.07,
+                        "w": 463.94,
+                        "h": 33.84
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "Atenciosamente,",
+                    "md": "Atenciosamente,",
+                    "bBox": {
+                        "x": 265.37,
+                        "y": 587.59,
+                        "w": 93.37,
+                        "h": 12
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "BEM DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+                    "md": "BEM DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+                    "bBox": {
+                        "x": 113.9,
+                        "y": 106.84,
+                        "w": 384.5,
+                        "h": 536.58
+                    }
+                }
+            ],
+            "status": "OK",
+            "originalOrientationAngle": 0,
+            "links": [],
+            "width": 612,
+            "height": 792,
+            "triggeredAutoMode": false,
+            "parsingMode": "premium",
+            "structuredData": null,
+            "noStructuredContent": false,
+            "noTextContent": false,
+            "pageHeaderMarkdown": "",
+            "pageFooterMarkdown": "",
+            "slideSpeakerNotes": null,
+            "slideSectionName": null,
+            "confidence": 1
+        }
+    ],
+    "job_metadata": {
+        "credits_used": 0,
+        "job_credits_usage": 0,
+        "job_pages": 1,
+        "job_auto_mode_triggered_pages": 0,
+        "job_is_cache_hit": false
+    }
+}

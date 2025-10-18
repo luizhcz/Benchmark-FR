@@ -1,0 +1,162 @@
+{
+    "pages": [
+        {
+            "page": 1,
+            "text": "                                                               QITECH\n\nCOBUCCIO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS\nCNPJ nº 32.526.025/0001-10\n        (“FUNDO”)\n\n      FATO RELEVANTE\n\nA Singulare Corretora de Títulos e Valores Mobiliários S.A., inscrita no CNPJ sob o nº\n62.285.390/0001-40, com sede na Av. Brigadeiro Faria Lima, 1.355 – 5º andar, cidade e Estado\nde São Paulo, instituição administradora (“Administradora”) do FUNDO, vem comunicar aos\ncotistas e ao mercado em geral que devido à atualização das    provisões para devedores\nduvidosos (“PDD”) do FUNDO, em 14 de maio de 2025 o valor do patrimônio líquido apresentou\nvariação negativa, equivalente a – 12,76%.\n\nInformações  adicionais  poderão ser  obtidas  junto  à Administradora,  pelo   e-mail:\nadministracao.fundos@singulare.com.br.\n\n                         São Paulo, 16 de maio de 2025.\n\n             Singulare Corretora de Títulos e Valores Mobiliários S.A.\n\n\n\n\n\n\n\n\n\n\nqitech.com.br     Rua Maria Carolina, 624, 7º - 12 ºandar,\n                  Jardim Paulistano - CEP 01445-000\n                  SP - São Paulo",
+            "md": "\n# COBUCCIO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS\n## CNPJ nº 32.526.025/0001-10\n(“FUNDO”)\n\n## Fato Relevante\n\nA Singulare Corretora de Títulos e Valores Mobiliários S.A., inscrita no CNPJ sob o nº 62.285.390/0001-40, com sede na Av. Brigadeiro Faria Lima, 1.355 – 5º andar, cidade e Estado de São Paulo, instituição administradora (“Administradora”) do FUNDO, vem comunicar aos cotistas e ao mercado em geral que devido à atualização das provisões para devedores duvidosos (“PDD”) do FUNDO, em 14 de maio de 2025 o valor do patrimônio líquido apresentou variação negativa, equivalente a – 12,76%.\n\nInformações adicionais poderão ser obtidas junto à Administradora, pelo e-mail: administracao.fundos@singulare.com.br.\n\nSão Paulo, 16 de maio de 2025.\n\nSingulare Corretora de Títulos e Valores Mobiliários S.A.\n",
+            "images": [
+                {
+                    "name": "img_p0_1.png",
+                    "height": 40.70000076293945,
+                    "width": 123.85000610351562,
+                    "x": 400.8500061035156,
+                    "y": 33.54999923706055,
+                    "original_width": 344,
+                    "original_height": 113,
+                    "ocr": [
+                        {
+                            "x": 97,
+                            "y": 35,
+                            "w": 226,
+                            "h": 46,
+                            "confidence": 0.978,
+                            "text": "QITECH"
+                        }
+                    ]
+                },
+                {
+                    "name": "page_1.jpg",
+                    "height": 841.9199829101562,
+                    "width": 595.3200073242188,
+                    "x": 0,
+                    "y": 0,
+                    "original_width": 2263,
+                    "original_height": 3200,
+                    "type": "full_page_screenshot"
+                }
+            ],
+            "charts": [],
+            "items": [
+                {
+                    "type": "heading",
+                    "lvl": 1,
+                    "value": "COBUCCIO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
+                    "md": "# COBUCCIO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
+                    "bBox": {
+                        "x": 108.26,
+                        "y": 84.38,
+                        "w": 392.6,
+                        "h": 12
+                    }
+                },
+                {
+                    "type": "heading",
+                    "lvl": 2,
+                    "value": "CNPJ nº 32.526.025/0001-10",
+                    "md": "## CNPJ nº 32.526.025/0001-10",
+                    "bBox": {
+                        "x": 225.77,
+                        "y": 98.18,
+                        "w": 157.89,
+                        "h": 12
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "(“FUNDO”)",
+                    "md": "(“FUNDO”)",
+                    "bBox": {
+                        "x": 273.41,
+                        "y": 111.98,
+                        "w": 62.56,
+                        "h": 12
+                    }
+                },
+                {
+                    "type": "heading",
+                    "lvl": 2,
+                    "value": "Fato Relevante",
+                    "md": "## Fato Relevante",
+                    "bBox": {
+                        "x": 250.37,
+                        "y": 153.38,
+                        "w": 108.76,
+                        "h": 12
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "A Singulare Corretora de Títulos e Valores Mobiliários S.A., inscrita no CNPJ sob o nº 62.285.390/0001-40, com sede na Av. Brigadeiro Faria Lima, 1.355 – 5º andar, cidade e Estado de São Paulo, instituição administradora (“Administradora”) do FUNDO, vem comunicar aos cotistas e ao mercado em geral que devido à atualização das provisões para devedores duvidosos (“PDD”) do FUNDO, em 14 de maio de 2025 o valor do patrimônio líquido apresentou variação negativa, equivalente a – 12,76%.",
+                    "md": "A Singulare Corretora de Títulos e Valores Mobiliários S.A., inscrita no CNPJ sob o nº 62.285.390/0001-40, com sede na Av. Brigadeiro Faria Lima, 1.355 – 5º andar, cidade e Estado de São Paulo, instituição administradora (“Administradora”) do FUNDO, vem comunicar aos cotistas e ao mercado em geral que devido à atualização das provisões para devedores duvidosos (“PDD”) do FUNDO, em 14 de maio de 2025 o valor do patrimônio líquido apresentou variação negativa, equivalente a – 12,76%.",
+                    "bBox": {
+                        "x": 53.88,
+                        "y": 180.98,
+                        "w": 501.77,
+                        "h": 205.23
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "Informações adicionais poderão ser obtidas junto à Administradora, pelo e-mail: administracao.fundos@singulare.com.br.",
+                    "md": "Informações adicionais poderão ser obtidas junto à Administradora, pelo e-mail: administracao.fundos@singulare.com.br.",
+                    "bBox": {
+                        "x": 53.88,
+                        "y": 277.61,
+                        "w": 501.65,
+                        "h": 25.8
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "São Paulo, 16 de maio de 2025.",
+                    "md": "São Paulo, 16 de maio de 2025.",
+                    "bBox": {
+                        "x": 211.97,
+                        "y": 332.81,
+                        "w": 171.6,
+                        "h": 12
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "Singulare Corretora de Títulos e Valores Mobiliários S.A.",
+                    "md": "Singulare Corretora de Títulos e Valores Mobiliários S.A.",
+                    "bBox": {
+                        "x": 153.86,
+                        "y": 374.21,
+                        "w": 301.53,
+                        "h": 12
+                    }
+                }
+            ],
+            "status": "OK",
+            "originalOrientationAngle": 0,
+            "links": [
+                {
+                    "url": "mailto:administracao.fundos@singulare.com.br",
+                    "unsafeUrl": "mailto:administracao.fundos@singulare.com.br",
+                    "text": ""
+                }
+            ],
+            "width": 595.32,
+            "height": 841.92,
+            "triggeredAutoMode": false,
+            "parsingMode": "premium",
+            "structuredData": null,
+            "noStructuredContent": false,
+            "noTextContent": false,
+            "pageHeaderMarkdown": "",
+            "pageFooterMarkdown": "",
+            "slideSpeakerNotes": null,
+            "slideSectionName": null,
+            "confidence": 0.985
+        }
+    ],
+    "job_metadata": {
+        "credits_used": 0,
+        "job_credits_usage": 0,
+        "job_pages": 1,
+        "job_auto_mode_triggered_pages": 0,
+        "job_is_cache_hit": false
+    }
+}

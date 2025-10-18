@@ -1,0 +1,173 @@
+{
+    "pages": [
+        {
+            "page": 1,
+            "text": "    QITECH\n\n    VIAINVEST II FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTISSETORIAL CNPJ/ME Nº\n                                     30.035.329/0001-59\n                                         (“FUNDO”)\n\n    FATO RELEVANTE\n\n    A SINGULARE CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., instituição financeira\n    com sede na rua Maria Carolina, nº 624 - 11º andar, Jardim Paulistano, cidade e Estado de São\n    Paulo, inscrita no CNPJ sob o nº 62.285.390/0001-40, devidamente autorizada pela Comissão de\n    Valores Mobiliários (“CVM”) à prestação dos serviços de administração de carteira de títulos e\n    valores mobiliários, nos termos do Ato Declaratório CVM nº 1.498, expedido em 28 de agosto de\n    1990, na qualidade de administradora fiduciária do FUNDO (“Administradora”), vem, por meio\n    deste, e nos termos do artigo 64, § 3º, IX, da Resolução CVM nº 175 de 23 de dezembro de 2022\n    (“Res. CVM 175/22”), comunicar aos cotistas e ao mercado em geral o quanto segue:\n\n\n    EMISSÃO DE COTAS DE CLASSE FECHADA DO FUNDO\n\n    Nos termos da Assembleia Geral Extraordinária de Cotistas (“AGC”) do FUNDO, realizada no dia\n    02 de maio de 2025, os cotistas aprovaram a 1ª (primeira) emissão de cotas da 2ª (segunda) série\n    da subclasse Sênior do FUNDO.\n\n\n    Informações adicionais  poderão  ser  obtidas  junto  à  Administradora,  pelo  e-mail:\n    administracao.fundos@singulare.com.br.\n\n\n    São Paulo, 02 de maio de 2025.\n\n\nSINGULARE CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.\n                      Administradora\n\n\n\n\n\n\n\n\n\n\n    qitech.com.br    Rua Maria Carolina, 624, 7º - 12º andar,\n                            Jardim Paulistano - CEP 01445-000\n                                               São Paulo - SP",
+            "md": "\n# VIAINVEST II FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTISSETORIAL CNPJ/ME Nº 30.035.329/0001-59\n(“FUNDO”)\n\n## FATO RELEVANTE\n\nA SINGULARE CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., instituição financeira com sede na rua Maria Carolina, nº 624 - 11º andar, Jardim Paulistano, cidade e Estado de São Paulo, inscrita no CNPJ sob o nº 62.285.390/0001-40, devidamente autorizada pela Comissão de Valores Mobiliários (“CVM”) à prestação dos serviços de administração de carteira de títulos e valores mobiliários, nos termos do Ato Declaratório CVM nº 1.498, expedido em 28 de agosto de 1990, na qualidade de administradora fiduciária do FUNDO (“Administradora”), vem, por meio deste, e nos termos do artigo 64, § 3º, IX, da Resolução CVM nº 175 de 23 de dezembro de 2022 (“Res. CVM 175/22”), comunicar aos cotistas e ao mercado em geral o quanto segue:\n\n### EMISSÃO DE COTAS DE CLASSE FECHADA DO FUNDO\n\nNos termos da Assembleia Geral Extraordinária de Cotistas (“AGC”) do FUNDO, realizada no dia 02 de maio de 2025, os cotistas aprovaram a 1ª (primeira) emissão de cotas da 2ª (segunda) série da subclasse Sênior do FUNDO.\n\nInformações adicionais poderão ser obtidas junto à Administradora, pelo e-mail: administracao.fundos@singulare.com.br.\n\nSão Paulo, 02 de maio de 2025.\n\nSINGULARE CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.  \nAdministradora\n",
+            "images": [
+                {
+                    "name": "img_p0_1.png",
+                    "height": 40.69999694824219,
+                    "width": 123.85000610351562,
+                    "x": 417.6000061035156,
+                    "y": 27.149999618530273,
+                    "original_width": 344,
+                    "original_height": 113,
+                    "ocr": [
+                        {
+                            "x": 97,
+                            "y": 35,
+                            "w": 226,
+                            "h": 46,
+                            "confidence": 0.978,
+                            "text": "QITECH"
+                        }
+                    ]
+                },
+                {
+                    "name": "page_1.jpg",
+                    "height": 841.9199829101562,
+                    "width": 595.3200073242188,
+                    "x": 0,
+                    "y": 0,
+                    "original_width": 2263,
+                    "original_height": 3200,
+                    "type": "full_page_screenshot"
+                }
+            ],
+            "charts": [],
+            "items": [
+                {
+                    "type": "heading",
+                    "lvl": 1,
+                    "value": "VIAINVEST II FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTISSETORIAL CNPJ/ME Nº 30.035.329/0001-59",
+                    "md": "# VIAINVEST II FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTISSETORIAL CNPJ/ME Nº 30.035.329/0001-59",
+                    "bBox": {
+                        "x": 54.36,
+                        "y": 84.5,
+                        "w": 486.51,
+                        "h": 28.8
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "(“FUNDO”)",
+                    "md": "(“FUNDO”)",
+                    "bBox": {
+                        "x": 267.53,
+                        "y": 118.1,
+                        "w": 60.36,
+                        "h": 12
+                    }
+                },
+                {
+                    "type": "heading",
+                    "lvl": 2,
+                    "value": "FATO RELEVANTE",
+                    "md": "## FATO RELEVANTE",
+                    "bBox": {
+                        "x": 257.09,
+                        "y": 151.7,
+                        "w": 95.14,
+                        "h": 12
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "A SINGULARE CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., instituição financeira com sede na rua Maria Carolina, nº 624 - 11º andar, Jardim Paulistano, cidade e Estado de São Paulo, inscrita no CNPJ sob o nº 62.285.390/0001-40, devidamente autorizada pela Comissão de Valores Mobiliários (“CVM”) à prestação dos serviços de administração de carteira de títulos e valores mobiliários, nos termos do Ato Declaratório CVM nº 1.498, expedido em 28 de agosto de 1990, na qualidade de administradora fiduciária do FUNDO (“Administradora”), vem, por meio deste, e nos termos do artigo 64, § 3º, IX, da Resolução CVM nº 175 de 23 de dezembro de 2022 (“Res. CVM 175/22”), comunicar aos cotistas e ao mercado em geral o quanto segue:",
+                    "md": "A SINGULARE CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., instituição financeira com sede na rua Maria Carolina, nº 624 - 11º andar, Jardim Paulistano, cidade e Estado de São Paulo, inscrita no CNPJ sob o nº 62.285.390/0001-40, devidamente autorizada pela Comissão de Valores Mobiliários (“CVM”) à prestação dos serviços de administração de carteira de títulos e valores mobiliários, nos termos do Ato Declaratório CVM nº 1.498, expedido em 28 de agosto de 1990, na qualidade de administradora fiduciária do FUNDO (“Administradora”), vem, por meio deste, e nos termos do artigo 64, § 3º, IX, da Resolução CVM nº 175 de 23 de dezembro de 2022 (“Res. CVM 175/22”), comunicar aos cotistas e ao mercado em geral o quanto segue:",
+                    "bBox": {
+                        "x": 53.88,
+                        "y": 185.42,
+                        "w": 501.82,
+                        "h": 433.28
+                    }
+                },
+                {
+                    "type": "heading",
+                    "lvl": 3,
+                    "value": "EMISSÃO DE COTAS DE CLASSE FECHADA DO FUNDO",
+                    "md": "### EMISSÃO DE COTAS DE CLASSE FECHADA DO FUNDO",
+                    "bBox": {
+                        "x": 53.88,
+                        "y": 353.93,
+                        "w": 292.03,
+                        "h": 12
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "Nos termos da Assembleia Geral Extraordinária de Cotistas (“AGC”) do FUNDO, realizada no dia 02 de maio de 2025, os cotistas aprovaram a 1ª (primeira) emissão de cotas da 2ª (segunda) série da subclasse Sênior do FUNDO.",
+                    "md": "Nos termos da Assembleia Geral Extraordinária de Cotistas (“AGC”) do FUNDO, realizada no dia 02 de maio de 2025, os cotistas aprovaram a 1ª (primeira) emissão de cotas da 2ª (segunda) série da subclasse Sênior do FUNDO.",
+                    "bBox": {
+                        "x": 53.88,
+                        "y": 387.65,
+                        "w": 501.62,
+                        "h": 45.6
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "Informações adicionais poderão ser obtidas junto à Administradora, pelo e-mail: administracao.fundos@singulare.com.br.",
+                    "md": "Informações adicionais poderão ser obtidas junto à Administradora, pelo e-mail: administracao.fundos@singulare.com.br.",
+                    "bBox": {
+                        "x": 53.88,
+                        "y": 471.91,
+                        "w": 501.53,
+                        "h": 146.79
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "São Paulo, 02 de maio de 2025.",
+                    "md": "São Paulo, 02 de maio de 2025.",
+                    "bBox": {
+                        "x": 216.89,
+                        "y": 539.23,
+                        "w": 161.61,
+                        "h": 12
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "SINGULARE CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.  \nAdministradora",
+                    "md": "SINGULARE CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.  \nAdministradora",
+                    "bBox": {
+                        "x": 121.34,
+                        "y": 589.75,
+                        "w": 366.47,
+                        "h": 28.95
+                    }
+                }
+            ],
+            "status": "OK",
+            "originalOrientationAngle": 0,
+            "links": [
+                {
+                    "url": "mailto:administracao.fundos@singulare.com.br",
+                    "unsafeUrl": "mailto:administracao.fundos@singulare.com.br",
+                    "text": ""
+                }
+            ],
+            "width": 595.32,
+            "height": 841.92,
+            "triggeredAutoMode": false,
+            "parsingMode": "premium",
+            "structuredData": null,
+            "noStructuredContent": false,
+            "noTextContent": false,
+            "pageHeaderMarkdown": "",
+            "pageFooterMarkdown": "",
+            "slideSpeakerNotes": null,
+            "slideSectionName": null,
+            "confidence": 1
+        }
+    ],
+    "job_metadata": {
+        "credits_used": 0,
+        "job_credits_usage": 0,
+        "job_pages": 1,
+        "job_auto_mode_triggered_pages": 0,
+        "job_is_cache_hit": false
+    }
+}

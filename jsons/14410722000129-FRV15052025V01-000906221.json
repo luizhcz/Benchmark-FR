@@ -1,0 +1,130 @@
+{
+    "pages": [
+        {
+            "page": 1,
+            "text": "    bradesco\n    bem dtvm\n\n\n\n\nTIVIO RENDA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO\n               Osasco, 15 de maio de 2025.\n\n\n    FATO RELEVANTE\n\n\n\n\n    A BEM DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA., inscrita\n    no CNPJ/MF sob o n.º 00.066.670/0001-00 (“BEM DTVM”), na qualidade de\n    administradora do TIVIO RENDA IMOBILIÁRIA FUNDO DE INVESTIMENTO\n    IMOBILIÁRIO, inscrito no CNPJ/MF sob nº 14.410.722/0001-29 (“FUNDO”), vem,\n    comunicar aos cotistas e ao mercado em geral, que o FUNDO contratou a XP\n    INVESTIMENTOS     CORRETORA DE CÂMBIO,  TÍTULOS  E VALORES\n    MOBILIÁRIOS S.A., instituição financeira com escritório na cidade e estado de\n    São Paulo, na Avenida Presidente Juscelino Kubitschek, nº 1909, 29º e 30º\n    andares, inscrita no CNPJ/MF sob o nº 02.332.886/0011-78 (“Formador de\n    Mercado”), para exercer   a função de formador de mercado, por prazo\n    indeterminado, com vigência mínima de 1 (um) ano, no âmbito da B3 S.A. – Brasil,\n    Bolsa, Balcão (“B3”), com a finalidade de fomentar a liquidez de suas cotas,\n    conforme as disposições da Resolução CVM nº 133, de 10 de junho de 2022,\n    conforme alterada, do Regulamento de Negociação da B3 e das demais normas\n    e regulamentos aplicáveis.\n\n\n\n    BEM DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+            "md": "\n# TIVIO RENDA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO\n\nOsasco, 15 de maio de 2025.\n\n## FATO RELEVANTE\n\nA BEM DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA., inscrita no CNPJ/MF sob o n.º 00.066.670/0001-00 (“BEM DTVM”), na qualidade de administradora do TIVIO RENDA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO, inscrito no CNPJ/MF sob nº 14.410.722/0001-29 (“FUNDO”), vem, comunicar aos cotistas e ao mercado em geral, que o FUNDO contratou a XP INVESTIMENTOS CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS S.A., instituição financeira com escritório na cidade e estado de São Paulo, na Avenida Presidente Juscelino Kubitschek, nº 1909, 29º e 30º andares, inscrita no CNPJ/MF sob o nº 02.332.886/0011-78 (“Formador de Mercado”), para exercer a função de formador de mercado, por prazo indeterminado, com vigência mínima de 1 (um) ano, no âmbito da B3 S.A. – Brasil, Bolsa, Balcão (“B3”), com a finalidade de fomentar a liquidez de suas cotas, conforme as disposições da Resolução CVM nº 133, de 10 de junho de 2022, conforme alterada, do Regulamento de Negociação da B3 e das demais normas e regulamentos aplicáveis.\n\nBEM DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.\n",
+            "images": [
+                {
+                    "name": "img_p0_1.jpg",
+                    "height": 63.75,
+                    "width": 143.9199981689453,
+                    "x": 85.05000305175781,
+                    "y": 49.599998474121094,
+                    "original_width": 294,
+                    "original_height": 130,
+                    "ocr": [
+                        {
+                            "x": 84,
+                            "y": 81,
+                            "w": 152,
+                            "h": 34,
+                            "confidence": 0.998,
+                            "text": "bem dtvm"
+                        },
+                        {
+                            "x": 87,
+                            "y": 40,
+                            "w": 188,
+                            "h": 40,
+                            "confidence": 1,
+                            "text": "bradesco"
+                        }
+                    ]
+                },
+                {
+                    "name": "page_1.jpg",
+                    "height": 792,
+                    "width": 612,
+                    "x": 0,
+                    "y": 0,
+                    "original_width": 2473,
+                    "original_height": 3200,
+                    "type": "full_page_screenshot"
+                }
+            ],
+            "charts": [],
+            "items": [
+                {
+                    "type": "heading",
+                    "lvl": 1,
+                    "value": "TIVIO RENDA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
+                    "md": "# TIVIO RENDA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
+                    "bBox": {
+                        "x": 110.78,
+                        "y": 157.58,
+                        "w": 416.24,
+                        "h": 280.73
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "Osasco, 15 de maio de 2025.",
+                    "md": "Osasco, 15 de maio de 2025.",
+                    "bBox": {
+                        "x": 229.73,
+                        "y": 179.54,
+                        "w": 232.08,
+                        "h": 258.77
+                    }
+                },
+                {
+                    "type": "heading",
+                    "lvl": 2,
+                    "value": "FATO RELEVANTE",
+                    "md": "## FATO RELEVANTE",
+                    "bBox": {
+                        "x": 253.37,
+                        "y": 223.22,
+                        "w": 208.44,
+                        "h": 215.09
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "A BEM DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA., inscrita no CNPJ/MF sob o n.º 00.066.670/0001-00 (“BEM DTVM”), na qualidade de administradora do TIVIO RENDA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO, inscrito no CNPJ/MF sob nº 14.410.722/0001-29 (“FUNDO”), vem, comunicar aos cotistas e ao mercado em geral, que o FUNDO contratou a XP INVESTIMENTOS CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS S.A., instituição financeira com escritório na cidade e estado de São Paulo, na Avenida Presidente Juscelino Kubitschek, nº 1909, 29º e 30º andares, inscrita no CNPJ/MF sob o nº 02.332.886/0011-78 (“Formador de Mercado”), para exercer a função de formador de mercado, por prazo indeterminado, com vigência mínima de 1 (um) ano, no âmbito da B3 S.A. – Brasil, Bolsa, Balcão (“B3”), com a finalidade de fomentar a liquidez de suas cotas, conforme as disposições da Resolução CVM nº 133, de 10 de junho de 2022, conforme alterada, do Regulamento de Negociação da B3 e das demais normas e regulamentos aplicáveis.",
+                    "md": "A BEM DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA., inscrita no CNPJ/MF sob o n.º 00.066.670/0001-00 (“BEM DTVM”), na qualidade de administradora do TIVIO RENDA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO, inscrito no CNPJ/MF sob nº 14.410.722/0001-29 (“FUNDO”), vem, comunicar aos cotistas e ao mercado em geral, que o FUNDO contratou a XP INVESTIMENTOS CORRETORA DE CÂMBIO, TÍTULOS E VALORES MOBILIÁRIOS S.A., instituição financeira com escritório na cidade e estado de São Paulo, na Avenida Presidente Juscelino Kubitschek, nº 1909, 29º e 30º andares, inscrita no CNPJ/MF sob o nº 02.332.886/0011-78 (“Formador de Mercado”), para exercer a função de formador de mercado, por prazo indeterminado, com vigência mínima de 1 (um) ano, no âmbito da B3 S.A. – Brasil, Bolsa, Balcão (“B3”), com a finalidade de fomentar a liquidez de suas cotas, conforme as disposições da Resolução CVM nº 133, de 10 de junho de 2022, conforme alterada, do Regulamento de Negociação da B3 e das demais normas e regulamentos aplicáveis.",
+                    "bBox": {
+                        "x": 110.78,
+                        "y": 89.32,
+                        "w": 416.39,
+                        "h": 485.91
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "BEM DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+                    "md": "BEM DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
+                    "bBox": {
+                        "x": 113.66,
+                        "y": 365.69,
+                        "w": 413.2,
+                        "h": 209.54
+                    }
+                }
+            ],
+            "status": "OK",
+            "originalOrientationAngle": 0,
+            "links": [],
+            "width": 612,
+            "height": 792,
+            "triggeredAutoMode": false,
+            "parsingMode": "premium",
+            "structuredData": null,
+            "noStructuredContent": false,
+            "noTextContent": false,
+            "pageHeaderMarkdown": "",
+            "pageFooterMarkdown": "",
+            "slideSpeakerNotes": null,
+            "slideSectionName": null,
+            "confidence": 1
+        }
+    ],
+    "job_metadata": {
+        "credits_used": 0,
+        "job_credits_usage": 0,
+        "job_pages": 1,
+        "job_auto_mode_triggered_pages": 0,
+        "job_is_cache_hit": false
+    }
+}

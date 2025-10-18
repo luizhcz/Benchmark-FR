@@ -1,0 +1,184 @@
+{
+    "pages": [
+        {
+            "page": 1,
+            "text": "    QITECH\n\n    VERITAS FORSETI FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS-NÃO\n                               PADRONIZADO\n                      CNPJ/MF nº 23.956.975/0001-93\n                                (“FUNDO”)\n\n    FATO RELEVANTE\n\n    A SINGULARE CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., instituição financeira\n    com sede na rua Maria Carolina, nº 624 - 11º andar, Jardim Paulistano, cidade e Estado de São\n    Paulo, inscrita no CNPJ sob o nº 62.285.390/0001-40, devidamente autorizada pela Comissão de\n    Valores Mobiliários (“CVM”) à prestação dos serviços de administração de carteira de títulos e\n    valores mobiliários, nos termos do Ato Declaratório CVM nº 1.498, expedido em 28 de agosto de\n    1990, na qualidade de administradora fiduciária do FUNDO (“Administradora”), vem, por meio\n    deste, e nos termos do artigo 64, § 3º, VI, da Resolução CVM nº 175 de 23 de dezembro de 2022\n    (“Res. CVM 175/22”), comunicar aos cotistas e ao mercado em geral o quanto segue:\n\n\n    INCORPORAÇÃO\n\n    Nos termos da Assembleia Geral Extraordinária de Cotistas (“AGC”) do FUNDO, realizada no dia\n    08 de maio de 2025, os cotistas aprovaram a realização da incorporação do VERITAS FORSETI 2\n    FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS-NÃO PADRONIZADO, inscrito no CNPJ\n    sob o nº 26.488.875/0001-78 (“Incorporação” e “Fundo Incorporado”, respectivamente), nos\n    termos da incorporação aprovada na AGC do Fundo Incorporado em 05 de maio de 2025.\n\n    A Incorporação deverá ser realizada no fechamento do expediente bancário do dia 16 de maio de\n    2025.\n\n\n\n\n    Informações adicionais  poderão  ser  obtidas  junto  à  Administradora,  pelo  e-mail:\n    administracao.fundos@singulare.com.br.\n\n\n    São Paulo, 08 de maio de 2025.\n\n\nSINGULARE CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.\n                      Administradora\n\n    qitech.com.br    Rua Maria Carolina, 624, 7º - 12º andar,\n                            Jardim Paulistano - CEP 01445-000\n                                               São Paulo - SP",
+            "md": "\n# VERITAS FORSETI FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS-NÃO PADRONIZADO\n\nCNPJ/MF nº 23.956.975/0001-93 (“FUNDO”)\n\n## FATO RELEVANTE\n\nA SINGULARE CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., instituição financeira com sede na rua Maria Carolina, nº 624 - 11º andar, Jardim Paulistano, cidade e Estado de São Paulo, inscrita no CNPJ sob o nº 62.285.390/0001-40, devidamente autorizada pela Comissão de Valores Mobiliários (“CVM”) à prestação dos serviços de administração de carteira de títulos e valores mobiliários, nos termos do Ato Declaratório CVM nº 1.498, expedido em 28 de agosto de 1990, na qualidade de administradora fiduciária do FUNDO (“Administradora”), vem, por meio deste, e nos termos do artigo 64, § 3º, VI, da Resolução CVM nº 175 de 23 de dezembro de 2022 (“Res. CVM 175/22”), comunicar aos cotistas e ao mercado em geral o quanto segue:\n\n## INCORPORAÇÃO\n\nNos termos da Assembleia Geral Extraordinária de Cotistas (“AGC”) do FUNDO, realizada no dia 08 de maio de 2025, os cotistas aprovaram a realização da incorporação do VERITAS FORSETI 2 FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS-NÃO PADRONIZADO, inscrito no CNPJ sob o nº 26.488.875/0001-78 (“Incorporação” e “Fundo Incorporado”, respectivamente), nos termos da incorporação aprovada na AGC do Fundo Incorporado em 05 de maio de 2025.\n\nA Incorporação deverá ser realizada no fechamento do expediente bancário do dia 16 de maio de 2025.\n\nInformações adicionais poderão ser obtidas junto à Administradora, pelo e-mail: administracao.fundos@singulare.com.br.\n\nSão Paulo, 08 de maio de 2025.\n\nSINGULARE CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.  \nAdministradora\n",
+            "images": [
+                {
+                    "name": "img_p0_1.png",
+                    "height": 40.69999694824219,
+                    "width": 123.75997924804688,
+                    "x": 417.6000061035156,
+                    "y": 27.899999618530273,
+                    "original_width": 343,
+                    "original_height": 113,
+                    "ocr": [
+                        {
+                            "x": 96,
+                            "y": 35,
+                            "w": 227,
+                            "h": 46,
+                            "confidence": 0.887,
+                            "text": "QITECH"
+                        }
+                    ]
+                },
+                {
+                    "name": "page_1.jpg",
+                    "height": 841.9199829101562,
+                    "width": 595.3200073242188,
+                    "x": 0,
+                    "y": 0,
+                    "original_width": 2263,
+                    "original_height": 3200,
+                    "type": "full_page_screenshot"
+                }
+            ],
+            "charts": [],
+            "items": [
+                {
+                    "type": "heading",
+                    "lvl": 1,
+                    "value": "VERITAS FORSETI FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS-NÃO PADRONIZADO",
+                    "md": "# VERITAS FORSETI FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS-NÃO PADRONIZADO",
+                    "bBox": {
+                        "x": 85.46,
+                        "y": 84.38,
+                        "w": 424.48,
+                        "h": 26.64
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "CNPJ/MF nº 23.956.975/0001-93 (“FUNDO”)",
+                    "md": "CNPJ/MF nº 23.956.975/0001-93 (“FUNDO”)",
+                    "bBox": {
+                        "x": 211.25,
+                        "y": 113.66,
+                        "w": 172.87,
+                        "h": 26.64
+                    }
+                },
+                {
+                    "type": "heading",
+                    "lvl": 2,
+                    "value": "FATO RELEVANTE",
+                    "md": "## FATO RELEVANTE",
+                    "bBox": {
+                        "x": 257.09,
+                        "y": 162.02,
+                        "w": 95.14,
+                        "h": 12
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "A SINGULARE CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., instituição financeira com sede na rua Maria Carolina, nº 624 - 11º andar, Jardim Paulistano, cidade e Estado de São Paulo, inscrita no CNPJ sob o nº 62.285.390/0001-40, devidamente autorizada pela Comissão de Valores Mobiliários (“CVM”) à prestação dos serviços de administração de carteira de títulos e valores mobiliários, nos termos do Ato Declaratório CVM nº 1.498, expedido em 28 de agosto de 1990, na qualidade de administradora fiduciária do FUNDO (“Administradora”), vem, por meio deste, e nos termos do artigo 64, § 3º, VI, da Resolução CVM nº 175 de 23 de dezembro de 2022 (“Res. CVM 175/22”), comunicar aos cotistas e ao mercado em geral o quanto segue:",
+                    "md": "A SINGULARE CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A., instituição financeira com sede na rua Maria Carolina, nº 624 - 11º andar, Jardim Paulistano, cidade e Estado de São Paulo, inscrita no CNPJ sob o nº 62.285.390/0001-40, devidamente autorizada pela Comissão de Valores Mobiliários (“CVM”) à prestação dos serviços de administração de carteira de títulos e valores mobiliários, nos termos do Ato Declaratório CVM nº 1.498, expedido em 28 de agosto de 1990, na qualidade de administradora fiduciária do FUNDO (“Administradora”), vem, por meio deste, e nos termos do artigo 64, § 3º, VI, da Resolução CVM nº 175 de 23 de dezembro de 2022 (“Res. CVM 175/22”), comunicar aos cotistas e ao mercado em geral o quanto segue:",
+                    "bBox": {
+                        "x": 53.88,
+                        "y": 195.62,
+                        "w": 501.82,
+                        "h": 534.32
+                    }
+                },
+                {
+                    "type": "heading",
+                    "lvl": 2,
+                    "value": "INCORPORAÇÃO",
+                    "md": "## INCORPORAÇÃO",
+                    "bBox": {
+                        "x": 53.88,
+                        "y": 364.13,
+                        "w": 93.01,
+                        "h": 12
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "Nos termos da Assembleia Geral Extraordinária de Cotistas (“AGC”) do FUNDO, realizada no dia 08 de maio de 2025, os cotistas aprovaram a realização da incorporação do VERITAS FORSETI 2 FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS-NÃO PADRONIZADO, inscrito no CNPJ sob o nº 26.488.875/0001-78 (“Incorporação” e “Fundo Incorporado”, respectivamente), nos termos da incorporação aprovada na AGC do Fundo Incorporado em 05 de maio de 2025.",
+                    "md": "Nos termos da Assembleia Geral Extraordinária de Cotistas (“AGC”) do FUNDO, realizada no dia 08 de maio de 2025, os cotistas aprovaram a realização da incorporação do VERITAS FORSETI 2 FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS-NÃO PADRONIZADO, inscrito no CNPJ sob o nº 26.488.875/0001-78 (“Incorporação” e “Fundo Incorporado”, respectivamente), nos termos da incorporação aprovada na AGC do Fundo Incorporado em 05 de maio de 2025.",
+                    "bBox": {
+                        "x": 53.88,
+                        "y": 99.02,
+                        "w": 501.68,
+                        "h": 428.81
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "A Incorporação deverá ser realizada no fechamento do expediente bancário do dia 16 de maio de 2025.",
+                    "md": "A Incorporação deverá ser realizada no fechamento do expediente bancário do dia 16 de maio de 2025.",
+                    "bBox": {
+                        "x": 53.88,
+                        "y": 364.13,
+                        "w": 501.64,
+                        "h": 231.02
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "Informações adicionais poderão ser obtidas junto à Administradora, pelo e-mail: administracao.fundos@singulare.com.br.",
+                    "md": "Informações adicionais poderão ser obtidas junto à Administradora, pelo e-mail: administracao.fundos@singulare.com.br.",
+                    "bBox": {
+                        "x": 53.88,
+                        "y": 583.15,
+                        "w": 501.53,
+                        "h": 146.79
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "São Paulo, 08 de maio de 2025.",
+                    "md": "São Paulo, 08 de maio de 2025.",
+                    "bBox": {
+                        "x": 53.88,
+                        "y": 515.83,
+                        "w": 324.62,
+                        "h": 146.79
+                    }
+                },
+                {
+                    "type": "text",
+                    "value": "SINGULARE CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.  \nAdministradora",
+                    "md": "SINGULARE CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.  \nAdministradora",
+                    "bBox": {
+                        "x": 121.34,
+                        "y": 701.14,
+                        "w": 366.47,
+                        "h": 28.8
+                    }
+                }
+            ],
+            "status": "OK",
+            "originalOrientationAngle": 0,
+            "links": [
+                {
+                    "url": "mailto:administracao.fundos@singulare.com.br",
+                    "unsafeUrl": "mailto:administracao.fundos@singulare.com.br",
+                    "text": ""
+                }
+            ],
+            "width": 595.32,
+            "height": 841.92,
+            "triggeredAutoMode": false,
+            "parsingMode": "premium",
+            "structuredData": null,
+            "noStructuredContent": false,
+            "noTextContent": false,
+            "pageHeaderMarkdown": "",
+            "pageFooterMarkdown": "",
+            "slideSpeakerNotes": null,
+            "slideSectionName": null,
+            "confidence": 1
+        }
+    ],
+    "job_metadata": {
+        "credits_used": 0,
+        "job_credits_usage": 0,
+        "job_pages": 1,
+        "job_auto_mode_triggered_pages": 0,
+        "job_is_cache_hit": false
+    }
+}
